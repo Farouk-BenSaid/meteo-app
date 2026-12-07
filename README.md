@@ -235,6 +235,14 @@ The app sends the selected location's coordinates to the forecast service and th
 
 Screenshots of the running app have not been added to this repository yet. To document the UI, add device or emulator captures under a folder such as `docs/screenshots/`, then embed them here. Suggested captures: the home screen, hourly/seven-day forecast, weather details, city search/saved locations, and settings.
 
+<img width="1344" height="2992" alt="Screenshot_20261207_040309" src="https://github.com/user-attachments/assets/cd574236-0b97-4bc3-b744-eb27ae1e608c" />
+<img width="1344" height="2992" alt="Screenshot_20261207_040300" src="https://github.com/user-attachments/assets/3af13f16-2fbe-400b-9027-bbd48d347c62" />
+<img width="1344" height="2992" alt="Screenshot_20261207_040252" src="https://github.com/user-attachments/assets/976e5803-23bf-477c-9d89-1abf85f0473d" />
+<img width="1344" height="2992" alt="Screenshot_20261207_040243" src="https://github.com/user-attachments/assets/e4ff0448-ec01-4b79-8324-c1cec844f1ff" />
+<img width="1344" height="2992" alt="Screenshot_20261207_040234" src="https://github.com/user-attachments/assets/dcb12a52-3e2e-45c0-8253-147d101f9e93" />
+<img width="1344" height="2992" alt="Screenshot_20261207_040153" src="https://github.com/user-attachments/assets/674ac793-8030-4274-8047-f2bf40f83751" />
+
+
 ##  Author
 
 **Farouk BenSaid**
