@@ -1,5 +1,12 @@
 #  Meteo — Android Weather App
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white" alt="Platform: Android" />
+  <img src="https://img.shields.io/badge/Language-Java-orange?logo=openjdk&logoColor=white" alt="Language: Java" />
+  <img src="https://img.shields.io/badge/Minimum%20SDK-24%20(Android%207.0)-blue" alt="Minimum SDK: 24" />
+  <a href="https://open-meteo.com/"><img src="https://img.shields.io/badge/Weather%20API-Open--Meteo-2563eb" alt="Weather API: Open-Meteo" /></a>
+</p>
+
 **Meteo** is a native Android weather application built with **Java** and **Android Studio**. It provides current weather conditions, hourly and seven-day forecasts, detailed weather metrics, location-based weather, and city search. Its interface also adapts its background and animated effects to the current weather conditions.
 
 > Weather and geocoding data are provided by [Open-Meteo](https://open-meteo.com/).
