@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Huge temperature, e.g. "24°" -->
+    <style name="TextAppearance.Meteo.Temperature" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">96sp</item>
+        <item name="android:fontFamily">@font/poppins_light</item>
+        <item name="android:textColor">@color/meteo_on_image</item>
+    </style>
+
+    <!-- City name -->
+    <style name="TextAppearance.Meteo.City" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">28sp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:textColor">@color/meteo_on_image</item>
+    </style>
+
+    <!-- Weather description, e.g. "Partly cloudy" -->
+    <style name="TextAppearance.Meteo.Condition" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:textColor">@color/meteo_on_image_secondary</item>
+    </style>
+
+    <!-- Section titles and hour labels -->
+    <style name="TextAppearance.Meteo.Label" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:textColor">@color/meteo_on_image</item>
+    </style>
+
+    <!-- Small details: wind, humidity... -->
+    <style name="TextAppearance.Meteo.Caption" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:textColor">@color/meteo_on_image_secondary</item>
+    </style>
+
+    <!-- Theme-colored styles (for Onboarding, Search, Saved, Settings) -->
+    <style name="TextAppearance.Meteo.Title" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">28sp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:textColor">@color/meteo_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Meteo.Heading" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:textColor">@color/meteo_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Meteo.Body" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:textColor">@color/meteo_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Meteo.BodySecondary" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:textColor">@color/meteo_text_secondary</item>
+    </style>
+
+    <!-- Image-based screens (white text) -->
+    <style name="TextAppearance.Meteo.HeadingOnImage" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:textColor">@color/meteo_on_image</item>
+    </style>
+
+    <style name="TextAppearance.Meteo.Value" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:textColor">@color/meteo_on_image</item>
+    </style>
+</resources>

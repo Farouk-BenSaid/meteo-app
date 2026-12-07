@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">Meteo</string>
+
+    <!-- General -->
+    <string name="back">Back</string>
+    <string name="search">Search city</string>
+    <string name="settings">Settings</string>
+    <string name="locations">Saved locations</string>
+    <string name="remove">Remove</string>
+    <string name="retry">Retry</string>
+    <string name="now">Now</string>
+    <string name="today">Today</string>
+    <string name="current_location">Current location</string>
+
+    <!-- Home -->
+    <string name="hourly_forecast">Hourly forecast</string>
+    <string name="seven_day_forecast">7-day forecast ›</string>
+    <string name="more_details">More details ›</string>
+    <string name="wind">Wind</string>
+    <string name="humidity">Humidity</string>
+    <string name="precipitation">Precipitation</string>
+    <string name="high_low">H: %1$s  L: %2$s</string>
+    <string name="updated_at">Updated %1$s · tap to refresh</string>
+    <string name="offline_updated_at">Offline · last update %1$s · tap to retry</string>
+
+    <!-- Screen titles -->
+    <string name="title_forecast">Forecast</string>
+    <string name="title_details">Details</string>
+    <string name="title_search">Search a city</string>
+    <string name="title_saved">Saved locations</string>
+    <string name="title_settings">Settings</string>
+    <string name="next_24_hours">Next 24 hours</string>
+    <string name="seven_day_title">7-day forecast</string>
+
+    <!-- Errors -->
+    <string name="error_no_location">No location selected.</string>
+    <string name="error_no_internet">No internet connection.</string>
+    <string name="error_server">Server error (%1$d).</string>
+    <string name="error_search">Could not search cities. Try again.</string>
+    <string name="error_gps">Could not get your position. Check that location is turned on.</string>
+    <string name="error_permission">Location permission denied. You can search for a city instead.</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Welcome to Meteo</string>
+    <string name="onboarding_text">Real-time weather, hourly and 7-day forecasts for your location or any city in the world.</string>
+    <string name="use_my_location">Use my location</string>
+    <string name="onboarding_search">Search a city instead</string>
+
+    <!-- Search and saved locations -->
+    <string name="search_hint">Search for a city</string>
+    <string name="search_prompt">Type at least 2 letters to search.</string>
+    <string name="search_empty">No city found.</string>
+    <string name="saved_empty">No saved locations yet.\nSearch for a city to add one.</string>
+    <string name="add_city">Add a city</string>
+
+    <!-- Settings -->
+    <string name="settings_units">Temperature unit</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_fahrenheit">°F</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_about">Weather data by Open-Meteo.com</string>
+
+    <!-- Details -->
+    <string name="detail_feels_like">Feels like</string>
+    <string name="detail_uv">UV index</string>
+    <string name="detail_sunrise">Sunrise</string>
+    <string name="detail_sunset">Sunset</string>
+    <string name="detail_pressure">Pressure</string>
+    <string name="detail_visibility">Visibility</string>
+    <string name="detail_wind">Wind</string>
+    <string name="detail_humidity">Humidity</string>
+    <string name="detail_precipitation">Precipitation</string>
+    <string name="detail_wind_from">From %1$s</string>
+    <string name="detail_rain_chance">Chance: %1$s</string>
+    <string name="uv_low">Low</string>
+    <string name="uv_moderate">Moderate</string>
+    <string name="uv_high">High</string>
+    <string name="uv_very_high">Very high</string>
+    <string name="uv_extreme">Extreme</string>
+
+    <!-- Weather descriptions -->
+    <string name="weather_clear">Clear sky</string>
+    <string name="weather_mainly_clear">Mainly clear</string>
+    <string name="weather_partly_cloudy">Partly cloudy</string>
+    <string name="weather_overcast">Overcast</string>
+    <string name="weather_fog">Fog</string>
+    <string name="weather_drizzle">Drizzle</string>
+    <string name="weather_rain">Rain</string>
+    <string name="weather_freezing_rain">Freezing rain</string>
+    <string name="weather_snow">Snow</string>
+    <string name="weather_snow_grains">Snow grains</string>
+    <string name="weather_rain_showers">Rain showers</string>
+    <string name="weather_snow_showers">Snow showers</string>
+    <string name="weather_thunderstorm">Thunderstorm</string>
+    <string name="weather_thunderstorm_hail">Thunderstorm with hail</string>
+    <string name="weather_unknown">Unknown</string>
+</resources>

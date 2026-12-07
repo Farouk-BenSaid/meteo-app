@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- LIGHT THEME (solid colors, with transparency only on the container) -->
+    <color name="meteo_background">#FFF3F0EA</color>
+    <color name="meteo_text_primary">#FF12161C</color>
+    <color name="meteo_text_secondary">#A612161C</color>
+    <color name="meteo_surface">#99FFFFFF</color>
+    <color name="meteo_divider">#1F12161C</color>
+    <color name="meteo_accent">#FF1F5FD1</color>
+    <color name="meteo_error">#FFC93B3B</color>
+
+    <!-- Text and shapes displayed over weather images (same in light and dark) -->
+    <color name="meteo_on_image">#FFFFFFFF</color>
+    <color name="meteo_on_image_secondary">#CCFFFFFF</color>
+    <color name="meteo_on_image_surface">#33FFFFFF</color>
+    <color name="meteo_on_image_divider">#33FFFFFF</color>
+
+    <color name="meteo_on_accent">#FFFFFFFF</color>
+    <color name="meteo_secondary_container">#FFE3DED3</color>
+    <color name="meteo_outline">#FFC9C4B8</color>
+</resources>
